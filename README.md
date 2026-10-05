@@ -9,7 +9,7 @@
 * **Neuroengineering & BCI:** Complex neural data analysis and brain-computer interfaces.
 * **Open Source Tools:** Active contributor to statistical modeling and signal processing packages.
 * **Medical Imaging & AI:** Studying predictive models and feature extraction to medical data.
-* **Open Science:** Dedicated to reproducibility, rigorous testing, and building accessible code for the scientific community.
+* **Open Science:** Dedicated to reproducibility, rigorous testing, building and improving accessible code for the scientific community.
 
 ## 🛠️ Tech Stack & Tools
 * **Languages:** Python, MATLAB, R, HTML/PHP
