@@ -13,7 +13,7 @@
 
 ## 🛠️ Tech Stack & Tools
 * **Languages:** Python, MATLAB, R, HTML/PHP
-* **Domain Tools:** NumPy, SciPy, Pandas, Pynapple, NeuroKit2, Keras, TensorFlow, PyTorch, Scikit-learn, Matplotlib.
+* **Domain Tools:** Pynapple, Neemos, NumPy, SciPy, Pandas, Pynapple, NeuroKit2, Keras, TensorFlow, PyTorch, Scikit-learn, Matplotlib.
 
 
 ## 🌱 What I'm currently working on
