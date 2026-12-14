@@ -1,28 +1,36 @@
-# Hi there! 👋 I'm José Miranda!
+# Hi there! 👋 I'm José Miranda
 
-### Biomedical Engineer | Neuroengineering & AI in Healthcare
+BSc in Biomedical Engineering and MSc student at NOVA School of Science and Technology, specializing in biosignal processing and neuroengineering. I build reproducible Python pipelines for neural and multimodal data, with research experience at the Champalimaud Foundation, LIBPhys (Biosignals Group) and the Neuroengineering and Computational Neuroscience Lab.
 
-  Bsc Biomedical Engineer and Master’s student at NOVA School of Science and Technology, specializing in biosignal processing and neuroengineering, with hands-on experience developing automated Python pipelines for multimodal data at the Champalimaud Foundation and LIBPhys, Biosignals Group. Parallel to my academic career, I am a high-performance Karate athlete and an 9-time National Champion. 
-  This journey has instilled in me a unique level of discipline, resilience, and focus, qualities I apply directly in many areas of my life. I strive to actively contribute to teams and projects that require excellence, innovation, and dedication in neuroengineering, computational neuroscience and building software tools that empower scientific discovery.
+Alongside my academic career, I am a high-performance Karate athlete, nine-time Portuguese National Champion and European and World medallist. That journey has instilled in me discipline, resilience and focus, qualities I apply to everything I do. I want to contribute to teams and projects that require excellence, innovation and dedication in neuroengineering, computational neuroscience and the scientific software that empowers discovery.
 
 ## 🧠 Focus Areas & Interests
-* **Neuroengineering & BCI:** Complex neural data analysis and brain-computer interfaces.
-* **Open Source Tools:** Active contributor to statistical modeling and signal processing packages.
-* **Medical Imaging & AI:** Studying predictive models and feature extraction to medical data.
-* **Open Science:** Dedicated to reproducibility, rigorous testing, building and improving accessible code for the scientific community.
+* **Research software for neuroscience:** building, testing and documenting tools that other researchers can rely on.
+* **Neuroengineering & electrophysiology:** analysis of neural recordings, including MEA data.
+* **Medical imaging & AI:** predictive models and feature extraction for medical data.
+
+## 🌐 Open-Source Contributions
+* **[Pynapple](https://github.com/pynapple-org/pynapple):** [#661](https://github.com/pynapple-org/pynapple/pull/661) 7–8× speedup of ISI histograms; [#690](https://github.com/pynapple-org/pynapple/pull/690) replaced unsafe pickle loading in NPZ files (CWE-502) with validated JSON metadata; [#683](https://github.com/pynapple-org/pynapple/pull/683) docs fix.
+* **[icalendar](https://github.com/PyCalendar/icalendar):** [#1829](https://github.com/PyCalendar/icalendar/pull/1829) xCal serialization for `vUid` (RFC 6321); [#1726](https://github.com/PyCalendar/icalendar/pull/1726) docs fix.
+* **[Open Library](https://github.com/internetarchive/openlibrary):** [#13473](https://github.com/internetarchive/openlibrary/pull/13473), [#13484](https://github.com/internetarchive/openlibrary/pull/13484).
+* **[Qiskit](https://github.com/Qiskit/qiskit):** [#16837](https://github.com/Qiskit/qiskit/pull/16837).
+
+## 📌 Featured Project
+**[hdc-adn-analysis](https://github.com/josemmiranda04/hdc-adn-analysis)**: head-direction cell analysis in the mouse anterodorsal thalamus with Pynapple and NeMoS (tuning curves, stability, Poisson GLM, Bayesian decoding validated on held-out data).
 
 ## 🛠️ Tech Stack & Tools
 * **Languages:** Python, MATLAB, R, HTML/PHP
-* **Domain Tools:** Pynapple, Neemos, NumPy, SciPy, Pandas, Pynapple, NeuroKit2, Keras, TensorFlow, PyTorch, Scikit-learn, Matplotlib.
-
+* **Neuroscience tools:** Pynapple, NeMoS, NeuroKit2
+* **Scientific Python & ML:** NumPy, SciPy, Pandas, Matplotlib, Scikit-learn, PyTorch, TensorFlow, Keras
+* **Workflow:** Git, GitHub (pull requests, code review, issues), pytest
 
 ## 🌱 What I'm currently working on
-* Exploring and contributing to open-source tools for systems neuroscience data analysis.
-* Deepening my knowledge of AI architectures for medical diagnosis and complex signal processing.
-* Studying and reading about Medical AI.
+* Developing Python tools for MEA electrophysiology analysis at the Neuroengineering and Computational Neuroscience Lab.
+* Contributing to open-source tools for systems neuroscience data analysis.
+* Deepening my knowledge of AI for medical imaging and signal processing.
 
 ## 📫 Let's connect
-* **LinkedIn:** www.linkedin.com/in/josé-miranda-735a28281
+* **LinkedIn:** [josé-miranda](https://www.linkedin.com/in/jos%C3%A9-miranda-735a28281/)
 * **Email:** josemiguelmiranda.33@gmail.com
 
 ---
